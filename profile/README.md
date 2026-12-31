@@ -1,145 +1,101 @@
-# Medtronic LABS — Building Health Systems for the Future
+# Medtronic LABS: SPICE
 
-> *One patient. One record. Coordinated handoffs at every step.*
+**SPICE** is Medtronic LABS’ open-source primary healthcare platform for connected, outcomes-focused care across communities and primary health facilities. It supports the patient journey from screening and early identification through diagnosis, treatment and ongoing follow-up, helping care teams work together around a patient’s changing needs.
 
-**Medtronic LABS** is a nonprofit health systems innovator with a mission to expand access to care for patients across the world. Formed in 2012 in partnership with Medtronic, we design and implement **operating intelligence for health systems** — combining strategy, technology, and in-country execution to unlock sustainable impact at scale.
+SPICE combines patient information with clinical decision support to help health workers identify risk, prioritize patients who need attention and determine the next step in care. It also gives health system leaders visibility into gaps in service delivery and patient outcomes.
 
-We work with Ministries of Health and health systems to achieve meaningful improvements in population health outcomes through intelligent enhancement of existing digital infrastructure and care delivery models, starting with primary care.
+SPICE connects community and facility care in both directions. A community health worker’s screening findings, assessments and referrals inform the facility’s clinical review. The diagnosis, prescription and care plan then guide follow-up in the community.
 
----
+Built for settings with limited connectivity, SPICE supports offline community workflows and uses open standards to support integration with national health information systems. It is recognized as a [Digital Public Good](https://app.digitalpublicgoods.net/a/10764), and Medtronic LABS works with Ministries of Health to adapt implementation to country needs and plan for long-term country ownership.
 
-## The Problem
-
-5 million people die each year in low- and middle-income countries from poor-quality care — **not from lack of access, but from fragmented systems that fail to coordinate and act.**
-
-The gaps are predictable and preventable:
-
-| Gap | Reality |
-|---|---|
-| **Process digitization ≠ transformation** | Digitizing workflows without redesigning them produces more data, not better outcomes |
-| **Data interoperability ≠ integration** | Data can flow between systems but doesn't coordinate what happens next |
-| **Insight ≠ action** | Dashboards improve visibility, but quality improves only when data drives role-specific actions |
-| **Technology tools ≠ outcomes** | Apps and AI support care only when combined with service delivery model innovation |
-
-The result: patients fall through the cracks. A woman with diabetes is screened in her community, referred to a facility, prescribed medication — and told to return in 30 days. Six months later, her blood glucose is uncontrolled and complications begin. No one followed up. No one knew she hadn't returned.
+📖 **Full documentation: [spice.docs.medtroniclabs.org](https://spice.docs.medtroniclabs.org/)**
 
 ---
 
-## Our Solutions
+## What SPICE does
 
-Medtronic LABS offers an integrated portfolio for health system transformation across the full digital maturity journey — from early digital foundations to advanced, AI-enabled ecosystems.
+- **Registers households and members** in the community, with consent, so care is organised around the family and the village as well as the individual patient.
+- **Supports community-level care** for maternal and child health, non-communicable diseases (such as hypertension and diabetes), eye care and other primary care services, using guided assessments and clinical decision support.
+- **Supports facility-level care**: medical review, diagnosis confirmation, lab investigations, prescribing and dispensing.
+- **Tracks follow-up and referrals** between community and facility, so patients are not lost between levels of care.
+- **Works offline.** Work is saved on the device and synchronised when a connection is available.
+- **Gives managers and supervisors visibility** through dashboards, reports and analytics.
+- **Adapts to each programme.** Workflows, forms, medications, lab tests, languages and the administrative hierarchy are configurable.
+- **Interoperates through open standards.** Clinical data is stored in HL7 FHIR format.
 
-### 🩺 SPICE — State-of-the-Art Integrated Primary Care Platform
+## Platform components
 
-**SPICE** is an open-source, certified [Digital Public Good](https://app.digitalpublicgoods.net/a/10764) and [Global Good for Health](https://globalgoodsguidebook.org/?global_goods=spice) deployed in 8 countries. It transforms how patients are identified, managed, and supported across the community-to-facility care continuum.
+| Component | Used by | Purpose |
+|---|---|---|
+| Mobile app (Android) | Community health workers, facility staff | Registration, screening, assessment, follow-up, medical review, dispensing; works offline |
+| Admin web portal | Administrators | Set up the administrative hierarchy, facilities, users, workflows, medications and lab tests |
+| Reporting stack (optional) | Programme managers, analysts | Flattens FHIR data into Postgres tables and charts them in Metabase |
+| Backend services and FHIR server | The above applications | Business logic, data storage, synchronisation, notifications |
 
-**Five core capabilities:**
-
-1. **Intelligent Screening & Case Finding** — Guideline-based eligibility, auto-interpretation, smart referral workflows
-2. **Care Quality & Decision Support** — Risk stratification, longitudinal trending, dosing support, treatment nudges, care gap alerts
-3. **Care Continuity & Follow-Up Automation** — Referral tracking, missed-visit workflows, structured follow-up
-4. **Patient Engagement & Behavioral Support** — Personal health profile, vitals trends, device integrations, behavioral nudges
-5. **Population Health Intelligence** — Care cascades, risk tracking, facility benchmarking, workforce analytics
-
-**Four platform modules:**
-
-| Module | What it does |
-|---|---|
-| **SPICE Core** | Offline-first clinical workflows, risk stratification, integrated primary care protocols, clinical decision support |
-| **SPICE Engage** | Targeted follow-up, automated SMS, 2-way SMS, in-app calling |
-| **SPICE Insights** | MoH report downloads, operational & clinical KPI dashboards, level-based user access |
-| **SPICE Connect** | FHIR, HL7, DHIS2, OpenMRS, ICD-11 integrations |
-
-SPICE 2.0 expands clinical coverage to the full primary care spectrum: malaria, ANC, PNC, child health, iCCM, TB, HIV, and immunization — built to WHO and national guidelines, with offline-first CHW workflows.
-
-### 🔗 Care Coordination Engine (CCE)
-
-The **CCE** is a protocol-based open network that intelligently connects existing digital systems for longitudinal care coordination. It doesn't replace systems — it orchestrates them.
-
-> *Observe → Detect → Act*
-
-The CCE reads events from existing EHRs and HIEs, identifies critical breaks (missed follow-ups, lost referrals, protocol drift), and drives time-bound actions to the right stakeholder — automatically.
-
-**What it enables:** closed-loop referrals · care gap monitoring · escalation ladders · point-of-care guidance · performance-based financing integration
-
-See the [openphc](https://github.com/openphc) org for CCE source code.
-
-### 🗺️ Blueprint Execution
-
-For governments ready to transform at a national scale, LABS provides end-to-end advisory and execution: landscape assessment, stakeholder alignment, architecture blueprints, tech stack configuration, pilot, and institutionalization — turning a digital health plan into a functioning national system.
-
----
-
-## Impact
-
-*Through April 2026*
-
-| Metric | Number |
-|---|---|
-| Population screened | **1.8M+** |
-| Patients enrolled | **414K+** |
-| Lives improved | **219K+** |
-| Health workers trained | **10K+** |
-| Countries active | **8** |
-
-**Clinical outcomes (peer-reviewed):**
-- −15.2 mmHg reduction in systolic blood pressure (uncontrolled hypertension cohort) — *Journal of Hypertension*
-- −17.6 mmHg reduction in systolic blood pressure — *Journal of Clinical Hypertension*
-- 19% improvement in hypertension control rates across 84,700 patients in 6 countries
-- Meaningful HbA1c reduction in 32,000+ diabetic patients across 6 countries
-
-**Active programs:** Ghana · Kenya · Sierra Leone · Tanzania · Rwanda · Bangladesh · United States
+The open-source release is the common platform. Country programmes add their own enhancements, configuration and modules on top of it.
 
 ---
 
 ## Repositories
 
-All SPICE source code is open-source under BSD-3-Clause. The platform is modular — teams can deploy individual components or the full stack.
+Start with **[spice-platform](https://github.com/Medtronic-LABS/spice-platform)**: it builds and runs the whole stack. All SPICE repositories are licensed under Apache 2.0.
 
 | Repository | Description |
 |---|---|
-| [`spice-server`](https://github.com/Medtronic-LABS/spice-server) | Core backend services (Java/Spring Boot) |
-| [`spice-2.0-server`](https://github.com/Medtronic-LABS/spice-2.0-server) | SPICE 2.0 server — expanded primary care disease coverage |
-| [`spice-android`](https://github.com/Medtronic-LABS/spice-android) | Android app for CHWs and clinicians (Kotlin) |
-| [`spice-2.0-android`](https://github.com/Medtronic-LABS/spice-2.0-android) | SPICE 2.0 Android — offline-first CHW workflows |
-| [`spice-admin-web`](https://github.com/Medtronic-LABS/spice-admin-web) | Admin portal for program management (TypeScript) |
-| [`spice-2.0-admin-web`](https://github.com/Medtronic-LABS/spice-2.0-admin-web) | SPICE 2.0 admin web (TypeScript, BSD-3-Clause) |
-| [`spice-fhir-adapter`](https://github.com/Medtronic-LABS/spice-fhir-adapter) | Converts SPICE data to FHIR format for HIE interoperability |
-| [`spice-coaching`](https://github.com/Medtronic-LABS/spice-coaching) | Micro-coaching SDK — AI-driven coaching for health workers |
-| [`spice-coaching-android`](https://github.com/Medtronic-LABS/spice-coaching-android) | Android app for micro-coaching |
-| [`spice-coaching-dashboard-ui`](https://github.com/Medtronic-LABS/spice-coaching-dashboard-ui) | Dashboard UI for micro-coaching program management |
-| [`data-insights-copilot`](https://github.com/Medtronic-LABS/data-insights-copilot) | Natural language queries over patient data — clinicians ask questions, get statistical summaries and charts (Python) |
-| [`openPHC`](https://github.com/Medtronic-LABS/openPHC) | OpenPHC DPI building blocks (see also [openphc org](https://github.com/openphc)) |
-| [`hapi-fhir-jpaserver-starter`](https://github.com/Medtronic-LABS/hapi-fhir-jpaserver-starter) | HAPI FHIR JPA server — FHIR R4 persistence layer |
+| [`spice-platform`](https://github.com/Medtronic-LABS/spice-platform) | Build, deployment, Docker Compose, seed data and docs spanning all services |
+| [`spice-mobile`](https://github.com/Medtronic-LABS/spice-mobile) | Android app for community health workers and facility staff |
+| [`spice-web`](https://github.com/Medtronic-LABS/spice-web) | Admin web portal |
+| [`spice-service`](https://github.com/Medtronic-LABS/spice-service) | Core clinical and admin services |
+| [`spice-user-service`](https://github.com/Medtronic-LABS/spice-user-service) | Users, organisations and authentication |
+| [`spice-offline-service`](https://github.com/Medtronic-LABS/spice-offline-service) | Offline data synchronisation for the mobile app |
+| [`spice-notification-service`](https://github.com/Medtronic-LABS/spice-notification-service) | Email and SMS notifications |
+| [`spice-fhir-server`](https://github.com/Medtronic-LABS/spice-fhir-server) | FHIR server, based on HAPI FHIR |
+| [`spice-fhir-mapper`](https://github.com/Medtronic-LABS/spice-fhir-mapper) | Maps SPICE data to and from FHIR |
+| [`spice-cfr-service`](https://github.com/Medtronic-LABS/spice-cfr-service) | Community facility registry, reporting and DHIS2 integration |
+| [`spice-common-service`](https://github.com/Medtronic-LABS/spice-common-service) | Shared library used by the backend services |
+
+Related projects: [`spice-coaching`](https://github.com/Medtronic-LABS/spice-coaching) (micro-coaching SDK), [`spice-coaching-android`](https://github.com/Medtronic-LABS/spice-coaching-android), [`spice-coaching-dashboard-ui`](https://github.com/Medtronic-LABS/spice-coaching-dashboard-ui), [`data-insights-copilot`](https://github.com/Medtronic-LABS/data-insights-copilot) (natural language queries over patient data).
 
 ---
 
-## Documentation
+## Impact
 
-Full SPICE platform documentation is at **[spice.docs.medtroniclabs.org](https://spice.docs.medtroniclabs.org/)**, covering architecture, clinical workflows, deployment guides, API references, and interoperability patterns.
+**SPICE in Bangladesh**, 47 districts, data up to 21 December 2026 (including records migrated from earlier systems):
 
-More about our technology platform at **[medtroniclabs.org/technology-platform](https://www.medtroniclabs.org/technology-platform/)**.
+| Metric | Number |
+|---|---|
+| Households registered | **2.4M** |
+| People registered | **6.6M** |
+| NCD patients (enrolled or referred) | **317K** |
+| Health encounters | **9.1M** |
+| Active health workers | **3,200+** |
+
+**Published clinical outcomes** from SPICE-enabled programmes:
+
+- *Journal of Hypertension*: 15.2 mmHg reduction in systolic blood pressure in the uncontrolled subgroup.
+- *Journal of Clinical Hypertension*: 17.6 mmHg reduction in systolic blood pressure in the uncontrolled subgroup.
+- A real-world evidence study of 52,000 patients with hypertension over six months across four countries shows a 7.9 mmHg reduction in blood pressure and control rates improving by 17.7%.
+- A real-world evidence study of 20,800 patients with diabetes over six months across four countries shows improved fasting and random blood glucose control.
 
 ---
 
 ## Data Privacy & Security
 
-SPICE is built with security and privacy by design — compliant with GDPR, HIPAA, and all regional regulations in countries of operation.
+SPICE complies with major international standards including GDPR and HIPAA, and with regional regulations in the countries of operation.
 
-- All data encrypted at rest and in transit
-- Reporting data de-identified before landing in the secure data warehouse
-- Role-based access controls with regular access audits
-- Regular assessments against the latest privacy and security standards
-- Government-owned by design — no vendor lock-in; your system, your data
+- All data is encrypted at rest and in transit
+- Role-based access control, with access audited at set intervals
+- Data used for reporting and analytics is fully de-identified
+- Built on security and privacy by design, with regular vulnerability and risk assessments
+
+Report security problems privately, as described in each repository's `SECURITY.md`, not in a public issue.
 
 ---
 
 ## Get Involved
 
-SPICE is open infrastructure for governments, health systems, and digital health implementers worldwide.
-
-- 📖 Read the [documentation](https://spice.docs.medtroniclabs.org/)
-- 💻 Explore the [repositories](https://github.com/orgs/Medtronic-LABS/repositories)
-- 🌐 Learn more at [medtroniclabs.org](https://www.medtroniclabs.org)
-- 📧 Reach us at [developer@medtroniclabs.org](mailto:developer@medtroniclabs.org)
-- 💼 [LinkedIn](https://www.linkedin.com/company/medtronic-labs) · [YouTube](https://www.youtube.com/@MedtronicLABS-01)
+- 💬 Start a [discussion on GitHub](https://github.com/orgs/Medtronic-LABS/discussions)
+- 🛠️ Read the [contributing guide](https://github.com/Medtronic-LABS/spice-platform/blob/main/CONTRIBUTING.md)
+- 📬 [Join the mailing list](https://forms.office.com/r/F5qcfJ0UES?origin=lprLink)
+- 📧 [community@medtroniclabs.org](mailto:community@medtroniclabs.org)
+- 🌐 [medtroniclabs.org](https://www.medtroniclabs.org) · [LinkedIn](https://www.linkedin.com/company/medtronic-labs) · [YouTube](https://www.youtube.com/@MedtronicLABS-01)
