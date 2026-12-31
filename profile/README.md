@@ -51,7 +51,6 @@ Start with **[spice-platform](https://github.com/Medtronic-LABS/spice-platform)*
 | [`spice-notification-service`](https://github.com/Medtronic-LABS/spice-notification-service) | Email and SMS notifications |
 | [`spice-fhir-server`](https://github.com/Medtronic-LABS/spice-fhir-server) | FHIR server, based on HAPI FHIR |
 | [`spice-fhir-mapper`](https://github.com/Medtronic-LABS/spice-fhir-mapper) | Maps SPICE data to and from FHIR |
-| [`spice-cfr-service`](https://github.com/Medtronic-LABS/spice-cfr-service) | Community facility registry, reporting and DHIS2 integration |
 | [`spice-common-service`](https://github.com/Medtronic-LABS/spice-common-service) | Shared library used by the backend services |
 
 Related projects: [`spice-coaching`](https://github.com/Medtronic-LABS/spice-coaching) (micro-coaching SDK), [`spice-coaching-android`](https://github.com/Medtronic-LABS/spice-coaching-android), [`spice-coaching-dashboard-ui`](https://github.com/Medtronic-LABS/spice-coaching-dashboard-ui), [`data-insights-copilot`](https://github.com/Medtronic-LABS/data-insights-copilot) (natural language queries over patient data).
